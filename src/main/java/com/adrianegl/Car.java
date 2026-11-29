@@ -17,8 +17,8 @@ import javafx.scene.paint.Color;
  */
 public class Car {
 
-    public static final double WIDTH = 70;
-    public static final double HEIGHT = 24;
+    public static final double WIDTH = 72;
+    public static final double HEIGHT = 41;
     public static final int IMAGE_COUNT = 4;
     private final int id;
     private double speed;
@@ -61,7 +61,7 @@ public class Car {
     public static Image loadCarImage(int index, double width) {
         int n = Math.floorMod(index, IMAGE_COUNT) + 1;
         String path = Car.class.getResource("images/car" + n + ".png").toExternalForm();
-        // requestedWidth, requestedHeight (0 = automático), preserveRatio, smooth
+        
         return new Image(path, width, 0, true, true);
     }
 
